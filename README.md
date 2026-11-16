@@ -37,11 +37,11 @@ File kita tetap tersimpan di codespace, tetapi **portofolio hasil BRSP kita adal
 
 ```bash
 git add .
-git commit -m "Minggu 2: anotasi E. coli K-12"
+git commit -m "Minggu 2: annotation E. coli K-12"
 git push
 ```
 
-File berukuran besar (genom yang diunduh dan sebagian output Prokka) otomatis dilewati oleh file `.gitignore`.
+File berukuran besar (genome yang diunduh dan sebagian output Prokka) otomatis dilewati oleh file `.gitignore`.
 
 ## Gunakan Free Hour dengan bijak
 

@@ -9,7 +9,7 @@
 #                                     ▲ minggu ini mencakup semua tahap ini
 #
 #  PERTANYAANNYA
-#    Apakah kelima bakteri ini mengelompok sesuai dengan taxonomy-nya?
+#    Apakah kelima bacteria ini mengelompok sesuai dengan taxonomy-nya?
 #
 #    Escherichia coli K-12          genome Minggu 2-mu
 #    Shigella flexneri 301          relative yang terkenal "mengejutkan"
@@ -71,7 +71,7 @@ done
 
 # YANG SEHARUSNYA KAMU LIHAT
 #   Empat file .ffn.gz di data/, ditambah ecoli_k12.ffn dari Minggu 2.
-#   Beberapa 16S copy per genome (E. coli punya 7). Bakteri memang sering
+#   Beberapa 16S copy per genome (E. coli punya 7). Bacteria memang sering
 #   membawa beberapa copy rRNA gene.
 #
 # Muncul "No such file" untuk ecoli_k12.ffn? Hasil Minggu 2-mu tidak ada di
@@ -82,8 +82,8 @@ done
 # LANGKAH 3  Ambil satu 16S per genome  (pelajaran 3.3)
 # -----------------------------------------------------------------------------
 # Phylogenetic tree butuh SATU sequence yang bisa dibandingkan untuk setiap
-# organisme. Kita pilih 16S copy yang TERPANJANG (paling mungkin full-length)
-# lalu menamainya dengan nama spesies, sehingga tree-nya menampilkan
+# organism. Kita pilih 16S copy yang TERPANJANG (paling mungkin full-length)
+# lalu menamainya dengan nama species, sehingga tree-nya menampilkan
 # "Escherichia_coli_K12", bukan "ECOLI_04012".
 #
 # Pertama untuk E. coli, satu perintah setiap kali, agar kamu bisa melihat
@@ -118,7 +118,7 @@ for pair in \
 done
 ls *_16S.fasta
 
-# CHECKPOINT: mengapa kita butuh tepat satu sequence per organisme?
+# CHECKPOINT: mengapa kita butuh tepat satu sequence per organism?
 
 
 # -----------------------------------------------------------------------------
@@ -140,7 +140,7 @@ seqkit fx2tab -n -l all_16S.fasta
 # LANGKAH 5  Alignment dengan MAFFT  (pelajaran 3.4)
 # -----------------------------------------------------------------------------
 # Alignment menjajarkan kelima sequence sehingga setiap kolom berisi posisi
-# yang "sama" pada setiap organisme, dengan menyisipkan gap (-) di tempat
+# yang "sama" pada setiap organism, dengan menyisipkan gap (-) di tempat
 # suatu sequence punya base tambahan atau kekurangan base. Baru setelah itu
 # kita bisa membandingkannya posisi demi posisi.
 
@@ -156,7 +156,7 @@ seqkit fx2tab -n -l aligned_16S.fasta
 # Lihat sepotong alignment, 60 kolom mulai dari posisi 1000:
 seqkit subseq --quiet -r 1000:1060 aligned_16S.fasta | seqkit seq -w 0
 
-# CHECKPOINT: pada potongan di atas, organisme mana yang paling berbeda dari
+# CHECKPOINT: pada potongan di atas, organism mana yang paling berbeda dari
 # yang lain? Apakah itu sesuai dengan perannya sebagai outgroup?
 
 
@@ -176,7 +176,7 @@ cat tree_16S.nwk
 #   Satu baris berisi kurung, nama, dan angka, diakhiri ";". Contohnya:
 #   (Escherichia_coli_K12:0.002,Shigella_flexneri_301:0.003,(Salmonella_...
 #
-#   Jangan khawatir kalau Pseudomonas tampak mengelompok dengan organisme
+#   Jangan khawatir kalau Pseudomonas tampak mengelompok dengan organism
 #   lain di sini. FastTree membuat UNROOTED tree: tree ini menunjukkan siapa
 #   yang dekat dengan siapa, tetapi tidak di mana tree bermula. Kamu akan
 #   memperbaikinya dengan me-root tree pada outgroup di Langkah 7.
@@ -210,7 +210,7 @@ cat tree_16S.nwk
 # -----------------------------------------------------------------------------
 # Tulis jawaban singkat di file bernama week3/interpretation.md:
 #
-#  1. Organisme mana yang paling dekat dengan E. coli K-12? Apakah itu sesuai
+#  1. Organism mana yang paling dekat dengan E. coli K-12? Apakah itu sesuai
 #     dengan dugaanmu berdasarkan namanya?
 #  2. Secara nama, Shigella adalah genus yang berbeda, tetapi letaknya tepat
 #     di samping (atau bahkan di dalam) E. coli. Cari tahu mengapa. Apakah

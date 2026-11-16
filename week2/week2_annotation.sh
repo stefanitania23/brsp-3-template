@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-#  BRSP Minggu 2: Genome Annotation Bakteri dengan Prokka
+#  BRSP Minggu 2: Bacterial Genome Annotation dengan Prokka
 #  OmicsLite · Bioinformatics Research Starter Program · versi Codespaces
 # =============================================================================
 #
@@ -177,7 +177,7 @@ grep -c "16S ribosomal RNA" ecoli_k12/ecoli_k12.tsv
 # -----------------------------------------------------------------------------
 # Tiga uji: gene density (~1 gene per kb), persentase hypothetical protein,
 # dan jumlah rRNA/tRNA dibandingkan dengan yang sudah diketahui untuk
-# organisme ini.
+# organism ini.
 
 P=ecoli_k12/ecoli_k12
 LEN=$(awk -F': ' '$1=="bases"{print $2}' $P.txt)
